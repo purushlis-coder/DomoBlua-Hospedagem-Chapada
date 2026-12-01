@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 26,
+  "proximo_indice": 27,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -365,6 +365,11 @@
       "data": "2026-11-28T20:43:15.253920+00:00",
       "post_id": "chapada-jardim-maytrea",
       "arquivo": "instagram/generated/20261128-2043-card-chapada-jardim-maytrea.jpg"
+    },
+    {
+      "data": "2026-12-01T09:27:36.235604+00:00",
+      "post_id": "cerrado-buriti-agua",
+      "arquivo": "instagram/generated/20261201-0927-card-cerrado-buriti-agua.jpg"
     }
   ]
 }
