@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 29,
+  "proximo_indice": 30,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -380,6 +380,11 @@
       "data": "2026-12-05T02:33:17.573542+00:00",
       "post_id": "dica-guias-locais",
       "arquivo": "instagram/generated/20261205-0233-card-dica-guias-locais.jpg"
+    },
+    {
+      "data": "2026-12-05T21:07:16.707047+00:00",
+      "post_id": "promo-silencio",
+      "arquivo": "instagram/generated/20261205-2107-card-promo-silencio.jpg"
     }
   ]
 }
