@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 28,
+  "proximo_indice": 29,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -375,6 +375,11 @@
       "data": "2026-12-03T20:37:07.326940+00:00",
       "post_id": "cachoeira-etiqueta",
       "arquivo": "instagram/generated/20261203-2037-card-cachoeira-etiqueta.jpg"
+    },
+    {
+      "data": "2026-12-05T02:33:17.573542+00:00",
+      "post_id": "dica-guias-locais",
+      "arquivo": "instagram/generated/20261205-0233-card-dica-guias-locais.jpg"
     }
   ]
 }
