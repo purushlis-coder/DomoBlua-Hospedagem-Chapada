@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 30,
+  "proximo_indice": 31,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -385,6 +385,11 @@
       "data": "2026-12-05T21:07:16.707047+00:00",
       "post_id": "promo-silencio",
       "arquivo": "instagram/generated/20261205-2107-card-promo-silencio.jpg"
+    },
+    {
+      "data": "2026-12-08T06:48:35.232300+00:00",
+      "post_id": "chapada-catarata-couros",
+      "arquivo": "instagram/generated/20261208-0648-card-chapada-catarata-couros.jpg"
     }
   ]
 }
