@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 31,
+  "proximo_indice": 32,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -390,6 +390,11 @@
       "data": "2026-12-08T06:48:35.232300+00:00",
       "post_id": "chapada-catarata-couros",
       "arquivo": "instagram/generated/20261208-0648-card-chapada-catarata-couros.jpg"
+    },
+    {
+      "data": "2026-12-10T08:56:07.348056+00:00",
+      "post_id": "cerrado-patrimonio-unesco",
+      "arquivo": "instagram/generated/20261210-0856-card-cerrado-patrimonio-unesco.jpg"
     }
   ]
 }
