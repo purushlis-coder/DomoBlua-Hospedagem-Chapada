@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 32,
+  "proximo_indice": 33,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -395,6 +395,11 @@
       "data": "2026-12-10T08:56:07.348056+00:00",
       "post_id": "cerrado-patrimonio-unesco",
       "arquivo": "instagram/generated/20261210-0856-card-cerrado-patrimonio-unesco.jpg"
+    },
+    {
+      "data": "2026-12-12T10:39:30.531852+00:00",
+      "post_id": "dica-hidratacao-sol",
+      "arquivo": "instagram/generated/20261212-1039-card-dica-hidratacao-sol.jpg"
     }
   ]
 }
