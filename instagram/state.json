@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 34,
+  "proximo_indice": 35,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -405,6 +405,11 @@
       "data": "2026-12-13T05:00:18.124189+00:00",
       "post_id": "chapada-sao-jorge",
       "arquivo": "instagram/generated/20261213-0500-card-chapada-sao-jorge.jpg"
+    },
+    {
+      "data": "2026-12-15T15:00:36.285083+00:00",
+      "post_id": "cerrado-nome-veadeiros",
+      "arquivo": "instagram/generated/20261215-1500-card-cerrado-nome-veadeiros.jpg"
     }
   ]
 }
