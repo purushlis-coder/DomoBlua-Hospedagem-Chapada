@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 36,
+  "proximo_indice": 37,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -415,6 +415,11 @@
       "data": "2026-12-17T01:29:37.361530+00:00",
       "post_id": "cachoeira-melhor-horario-foto",
       "arquivo": "instagram/generated/20261217-0129-card-cachoeira-melhor-horario-foto.jpg"
+    },
+    {
+      "data": "2026-12-18T23:47:21.162464+00:00",
+      "post_id": "dica-respeito-comunidades",
+      "arquivo": "instagram/generated/20261218-2347-card-dica-respeito-comunidades.jpg"
     }
   ]
 }
