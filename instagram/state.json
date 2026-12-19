@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 37,
+  "proximo_indice": 38,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -420,6 +420,11 @@
       "data": "2026-12-18T23:47:21.162464+00:00",
       "post_id": "dica-respeito-comunidades",
       "arquivo": "instagram/generated/20261218-2347-card-dica-respeito-comunidades.jpg"
+    },
+    {
+      "data": "2026-12-19T17:26:53.429366+00:00",
+      "post_id": "promo-trabalho-remoto",
+      "arquivo": "instagram/generated/20261219-1726-card-promo-trabalho-remoto.jpg"
     }
   ]
 }
