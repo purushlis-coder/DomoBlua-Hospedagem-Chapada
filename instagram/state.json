@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 39,
+  "proximo_indice": 40,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -430,6 +430,11 @@
       "data": "2026-12-22T02:16:37.858448+00:00",
       "post_id": "chapada-travessia-sete-quedas",
       "arquivo": "instagram/generated/20261222-0216-card-chapada-travessia-sete-quedas.jpg"
+    },
+    {
+      "data": "2026-12-24T00:34:51.984272+00:00",
+      "post_id": "cerrado-lobo-guara",
+      "arquivo": "instagram/generated/20261224-0034-card-cerrado-lobo-guara.jpg"
     }
   ]
 }
