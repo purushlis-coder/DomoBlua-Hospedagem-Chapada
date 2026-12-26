@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 40,
+  "proximo_indice": 41,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -435,6 +435,11 @@
       "data": "2026-12-24T00:34:51.984272+00:00",
       "post_id": "cerrado-lobo-guara",
       "arquivo": "instagram/generated/20261224-0034-card-cerrado-lobo-guara.jpg"
+    },
+    {
+      "data": "2026-12-26T00:21:29.070406+00:00",
+      "post_id": "dica-chuva-plano-b",
+      "arquivo": "instagram/generated/20261226-0021-card-dica-chuva-plano-b.jpg"
     }
   ]
 }
