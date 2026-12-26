@@ -1,5 +1,5 @@
 {
-  "proximo_indice": 41,
+  "proximo_indice": 42,
   "fotos_usadas": [
     "poco-do-motor.jpg",
     "rio-1.jpg",
@@ -440,6 +440,11 @@
       "data": "2026-12-26T00:21:29.070406+00:00",
       "post_id": "dica-chuva-plano-b",
       "arquivo": "instagram/generated/20261226-0021-card-dica-chuva-plano-b.jpg"
+    },
+    {
+      "data": "2026-12-26T17:55:01.375585+00:00",
+      "post_id": "chapada-ceu-estrelado",
+      "arquivo": "instagram/generated/20261226-1755-card-chapada-ceu-estrelado.jpg"
     }
   ]
 }
